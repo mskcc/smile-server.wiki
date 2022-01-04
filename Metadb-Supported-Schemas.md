@@ -1,2 +1,9 @@
 This page serves as a means to easily access and visualize the supported JSON schemas for outgoing Metadb Requests published to downstream clients. 
 
+Notes:
+- Version(s) v2.X and greater use the adopted universal schema which was added to support sample metadata from IGO and DMP
+
+Schemas:
+- v1.0 [coming soon]
+- v1.2 [coming soon]
+- [v2.0](https://github.com/mskcc/cmo-metadb/wiki/Schema-v2.0) 
