@@ -6,4 +6,5 @@ Notes:
 Schemas:
 - v1.0 [coming soon]
 - v1.2 [coming soon]
-- [v2.0](https://github.com/mskcc/cmo-metadb/wiki/Schema-v2.0) 
+- [v2.0](https://github.com/mskcc/smile-server/wiki/Schema-v2.0) 
+- [v2.1](https://github.com/mskcc/smile-server/wiki/Schema-v2.1)
