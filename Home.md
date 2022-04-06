@@ -1,1 +1,2 @@
-Welcome to the cmo-metadb wiki!
+## Contents:
+- [SMILE supported schemas](https://github.com/mskcc/smile-server/wiki/Metadb-Supported-Schemas)
