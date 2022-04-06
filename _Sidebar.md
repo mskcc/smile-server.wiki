@@ -1,1 +1,0 @@
-Metadb Supported Schemas
