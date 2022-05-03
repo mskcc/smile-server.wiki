@@ -126,3 +126,31 @@ Request Metadata:
   "strand": "string"
 }
 ```
+
+## 3. Pulling updates for a request from IGO LIMS
+
+Options to use when running the publisher tool for this scenario.
+
+```
+java -jar <path-to-jar> -c -r [comma-delimited list of request ids]
+```
+
+Example:
+
+```
+java -jar <path-to-jar> -c -r 12345_A,45678_G
+```
+
+## 4. Publishing a request as it is in SMILE to Voyager (and other consumers)
+
+Options to use when running the publisher tool for this scenario.
+
+```
+java -jar <path-to-jar> -m -r [comma-delimited list of request ids]
+```
+
+Example:
+
+```
+java -jar <path-to-jar> -m -r 12345_A,45678_G
+```
