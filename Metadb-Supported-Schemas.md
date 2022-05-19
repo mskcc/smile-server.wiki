@@ -9,4 +9,3 @@ Schemas:
 - [v2.0](https://github.com/mskcc/smile-server/wiki/Schema-v2.0) 
 - [v2.1](https://github.com/mskcc/smile-server/wiki/Schema-v2.1)
 - [v2.2](https://github.com/mskcc/smile-server/wiki/Schema-v2.2)
-- [v2.3](https://github.com/mskcc/smile-server/wiki/Schema-v2.3)
