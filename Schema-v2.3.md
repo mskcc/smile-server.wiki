@@ -1,4 +1,4 @@
-Changes from v1.2:
+Changes from v2.1:
 
 Sample-level (canonical Sample node) changes:
 - added "igoComplete"
