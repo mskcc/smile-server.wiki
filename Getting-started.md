@@ -1,6 +1,9 @@
 Note: this page is a work in progress but is meant to get someone started with running a local instance of the whole SMILE network of services. 
 
-Overview of repositories:
+## Simplified schematic of SMILE components
+![FIGURE_SIMPLIFIED-01](https://user-images.githubusercontent.com/15623749/171883442-1c52706a-b1f5-4fc6-8409-1d8426e249cd.png)
+
+## Overview of repositories:
 
 Docker images are available for the following SMILE repositories:
 - [request-filter](https://github.com/mskcc/smile-request-filter)
@@ -44,6 +47,8 @@ Where `$METADB_CONFIG_HOME` and `$METADB_DATA_DIR` are env variables for central
 
 ### NATS Jetstream configuration
 
+Resources: 
+- [Using docker for NATS Jetstream](https://docs.nats.io/running-a-nats-service/nats_docker/jetstream_docker)
 
 NATS Jetstream config (in our `docker-compose`):
 
@@ -195,6 +200,4 @@ Neo4j config (in our `docker-compose`):
 
 
 TODO:
-- [ ] Links out to neo4j, docker/docker-compose, nats + nats-jetstream
-- [ ] Example config for `jetstream.conf` and setting up consumers and streams
 - [ ] Simplified diagram for how the SMILE services are connected (see images made for Software for Science presentation)
