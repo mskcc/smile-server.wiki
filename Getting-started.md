@@ -9,9 +9,9 @@ Docker images are available for the following SMILE repositories:
 - [consistency-checker](https://github.com/mskcc/smile-consistency-checker)
 - [cpt-gateway](https://github.com/mskcc/smile-cpt-gateway)
 
+We use `docker-compose` to launch all of these services in addition to `neo4j` and `nats` but these can also be run with a simple `docker run` command.
 
 TODO:
-- [ ] Overview, links to all public repositories
 - [ ] Links out to neo4j, docker/docker-compose, nats + nats-jetstream
 - [ ] Example docker-compose commands
 - [ ] Example config for `jetstream.conf` and setting up consumers and streams
