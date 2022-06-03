@@ -1,9 +1,16 @@
 Note: this page is a work in progress but is meant to get someone started with running a local instance of the whole SMILE network of services. 
 
+**Contents:**
+- [Overview of SMILE repositories](#overview-of-smile-repositories)
+- [NATS Jetstream configuration](#nats-jetstream-configuration)
+  - [NATS Jetstream config snippet](#nats-jetstream-config-snippet)
+  - [NATS Streams and Consumers Setup](#nats-streams-and-consumers-setup)
+- [Neo4j configuration](#neo4j-configuration)
+
 ## Simplified schematic of SMILE components
 ![FIGURE_SIMPLIFIED-01](https://user-images.githubusercontent.com/15623749/171883442-1c52706a-b1f5-4fc6-8409-1d8426e249cd.png)
 
-## Overview of repositories:
+## Overview of SMILE repositories
 
 Docker images are available for the following SMILE repositories:
 - [request-filter](https://github.com/mskcc/smile-request-filter)
@@ -45,12 +52,12 @@ Snippet of `docker-compose` file:
 
 Where `$METADB_CONFIG_HOME` and `$METADB_DATA_DIR` are env variables for centralized locations for the configuration files for the individual SMILE components and data directories. 
 
-### NATS Jetstream configuration
+## NATS Jetstream configuration
 
 Resources: 
 - [Using docker for NATS Jetstream](https://docs.nats.io/running-a-nats-service/nats_docker/jetstream_docker)
 
-NATS Jetstream config (in our `docker-compose`):
+### NATS Jetstream config snippet
 
 ```
   nats-jetstream:
@@ -159,7 +166,7 @@ DEF_WAIT="300s"
 ```
 
 
-### Neo4j
+### Neo4j configuration
 
 Resources: 
 - [How-To: Run Neo4j in Docker](https://neo4j.com/developer/docker-run-neo4j/) 
@@ -197,7 +204,3 @@ Neo4j config (in our `docker-compose`):
         source: ${NEO4J_DATA_HOME}/plugins
         target: /plugins
 ```
-
-
-TODO:
-- [ ] Simplified diagram for how the SMILE services are connected (see images made for Software for Science presentation)
