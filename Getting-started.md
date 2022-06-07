@@ -1,5 +1,11 @@
 Note: this page is a work in progress but is meant to get someone started with running a local instance of the whole SMILE network of services. 
 
+**Versions:**
+- docker: 20.10.2
+- java: 1.8.0_261
+- mvn: 3.6.1
+
+
 **Contents:**
 - [Overview of SMILE repositories](#overview-of-smile-repositories)
 - [NATS Jetstream configuration](#nats-jetstream-configuration)
