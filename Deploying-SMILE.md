@@ -148,7 +148,7 @@ _Follow step #2 for [configuring Neo4j for docker](#2-neo4j) before proceeding a
 
 4. Set your `SPRING_CONFIG_LOCATION` for running the SMILE web sersvice.
 
-An example `application.properties` can be found at [cmo-metadb-configuration/resources/webapp/application.properties](https://github.mskcc.org/cmo/cmo-metadb-configuration/blob/master/resources/webapp/application.properties)
+An example `application.properties` can be found [here](https://github.com/mskcc/smile-server/wiki/Example-application.properties-for-running-SMILE-web-service-only)
 
 Set `${SPRING_CONFIG_LOCATION}` as the path to the example `application.properties` from `cmo-metadb-configuration` or your own version of this file.
 
