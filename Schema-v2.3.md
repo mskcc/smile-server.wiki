@@ -6,6 +6,8 @@ Added `status` to request metadata and sample metadata to capture validation sta
 
 Status JSON schema:
 
+_`status` is captured at the request-level and for every individual sample in a given request_
+
 ```
   "status": {
     "validationReport": "string",
