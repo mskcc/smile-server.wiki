@@ -1,4 +1,12 @@
-Request-level data:
+Page contents:
+- [Request-level data](#request-level-data)
+- [Sample-level data](#sample-level-data)
+- [IGO Request Schema](#igo-request-schema)
+- [Example IGO Request JSON](#example-igo-request-json)
+
+***
+
+# Request-level data:
 
 | field | description | type | required |
 | - | - | - | - |
@@ -11,7 +19,7 @@ Request-level data:
 | pooledNormals | list of fastQ paths | array[string] | y* (optionally if normal samples not included in request `samples` list) |
 
 
-Sample-level data
+# Sample-level data
 
 | field | description | type | required |
 | - | - | - | - |
@@ -93,7 +101,7 @@ CMO Sample Class accepted values:
 
 ***
 
-IGO Request Schema:
+# IGO Request Schema:
 ```
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -363,7 +371,7 @@ IGO Request Schema:
 }
 ```
 
-Example JSON:
+# Example IGO Request JSON:
 ```
 {
   "requestId": "MOCKREQUEST1_B",
