@@ -99,6 +99,16 @@ CMO Sample Class accepted values:
 - Unknown Tumor
 ```
 
+**CMO Sample ID Fields:** These are additional properties provided by IGO that are optionally used in combination with or in place of other properties used in the CMO sample label generation process. 
+
+| field | description | type |
+| - | - | - |
+| naToExtract | optionally used for resolving the nucleic acid abbreviation | string |
+| normalizedPatientId | optionally used in case of non-standard CMO patient IDs for cell line samples | string |
+| sampleType | optionally used for resolving the sample type abbreviation | string |
+| recipe | optionally used for resolving the nucleic acid abbreviation | string |
+
+
 ***
 
 # IGO Request Schema:
