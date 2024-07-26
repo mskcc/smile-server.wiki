@@ -10,7 +10,7 @@ _`status` is captured at the request-level and for every individual sample in a 
 
 ```
   "status": {
-    "validationReport": "string",
+    "validationReport": [{"string", "string"}],
     "validationStatus": true
   }
 ```
