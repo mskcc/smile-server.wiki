@@ -104,7 +104,8 @@ JSON Schema
           "IGORecommendation": "string",
           "comments": "string",
           "investigatorDecision": "string",
-          "qcReportType": "DNA"
+          "qcReportType": "DNA",
+          "din": float
         }
       ],
       "sampleAliases": [
