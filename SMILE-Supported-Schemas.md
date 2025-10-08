@@ -28,7 +28,7 @@ Validator output / appended JSON data schema:
 
 ```
   "status": {
-    "validationReport": [{"string", "string"}],
+    "validationReport": [{"string": "string"}],
     "validationStatus": true
   }
 ```
