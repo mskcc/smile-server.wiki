@@ -11,6 +11,8 @@ Page contents:
 | field | description | type | required |
 | - | - | - | - |
 | requestId | identifier, assigned by IGO, and a subset of `projectId` | string | y |
+| deliveryDate | IGO delivery date | timestamp | n |
+| ilabRequestId | iLab request ID | string | n |
 | projectId | identifier, assigned by IGO, prefix of `requestId` | string | y |
 | samples | array of samples (see table below for JSON property details) | array[samples] | y |
 | bicAnalysis | indicates if request is for BIC | boolean | y |
@@ -32,6 +34,7 @@ Page contents:
 | baitSet | used as part of the CMO label generation (see note) | string | y* (optionally, in combination with or in place of other properties required for CMO labels) |
 | igoComplete | indicator if analysis is complete for sample (i.e., fastqs available) | boolean | y |
 | cmoSampleIdFields | extra information for CMO label generation (see note) | map{string, string} | y* (optionally, in combination with or in place of other properties required for CMO labels) |
+| sampleStatus | IGO sample status (different from SMILE validation status) | string | n |
 
 
 **CMO label generation:**
